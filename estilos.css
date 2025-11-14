@@ -1,0 +1,372 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variables CSS para colores de la pagina */
+:root {
+    --color-violeta: #8B5CF6;
+    --color-azul: #3B82F6;
+    --color-blanco: #FFFFFF;
+    --color-negro: #000000;
+    --color-gris-claro: #F3F4F6;
+    --color-gris-oscuro: #1F2937;
+    --color-texto-oscuro: #111827;
+    --border-violeta: 4px solid #8B5CF6;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    color: var(--color-texto-oscuro);
+    background-color: var(--color-blanco);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: linear-gradient(135deg, var(--color-violeta) 0%, var(--color-azul) 100%);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.encabezado-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 2rem 2.8rem 2rem;
+}
+
+.encabezado-titulos {
+    text-align: left;
+}
+
+.encabezado-titulos h1 {
+    color: var(--color-blanco);
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.3rem;
+}
+
+.encabezado-titulos h2 {
+    color: var(--color-blanco);
+    font-size: 1.5rem;
+    font-weight: 400;
+    opacity: 0.95;
+}
+
+.boton-tema {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid var(--color-blanco);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-tema img {
+    width: 30px;
+    height: 30px;
+}
+
+.boton-tema:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.encabezado-perfil {
+    background-color: var(--color-blanco);
+    padding: 2rem 2rem 0.8rem 2rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.foto-perfil {
+    flex-shrink: 0;
+}
+
+.foto-perfil img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: var(--border-violeta);
+    object-fit: cover;
+}
+
+.info-perfil {
+    flex-grow: 1;
+}
+
+.info-perfil h3 {
+    font-size: 1.8rem;
+    color: var(--color-texto-oscuro);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+nav {
+    margin-top: 0;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 7rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.menu li {
+    display: inline-block;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--color-violeta);
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+    padding: 0.3rem 0;
+    border-bottom: 2px solid transparent;
+}
+
+.menu a:hover {
+    color: var(--color-azul);
+    border-bottom: 2px solid var(--color-azul);
+}
+
+.menu a.activo {
+    border-bottom: 2px solid var(--color-violeta);
+}
+
+main {
+    width: 100%;
+    margin: 0.8rem 0;
+    padding: 0;
+    flex: 1;
+}
+
+.cuadricula-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    background-color: transparent;
+    padding: 1.5rem 2rem;
+    border-radius: 0;
+}
+
+.elemento-info {
+    flex: 1 1 calc(50% - 0.75rem);
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.elemento-info label {
+    font-weight: 600;
+    color: var(--color-violeta);
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.elemento-info p {
+    font-size: 1.3rem;
+    color: var(--color-texto-oscuro);
+    font-weight: 500;
+}
+
+footer {
+    background-color: var(--color-blanco);
+    padding: 1.8rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.derechos-autor {
+    color: var(--color-negro);
+    font-size: 1rem;
+}
+
+.enlace-github {
+    color: var(--color-negro);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.enlace-github img {
+    width: 24px;
+    height: 24px;
+    background: white;
+    border-radius: 50%;
+}
+
+.enlace-github:hover {
+    color: var(--color-violeta);
+}
+
+body.modo-oscuro {
+    background-color: var(--color-gris-oscuro);
+    color: var(--color-blanco);
+}
+
+body.modo-oscuro .encabezado-perfil {
+    background-color: var(--color-gris-oscuro);
+}
+
+body.modo-oscuro .info-perfil h3 {
+    color: var(--color-blanco);
+}
+
+body.modo-oscuro .menu a {
+    color: var(--color-violeta);
+}
+
+body.modo-oscuro .menu a:hover {
+    color: #A78BFA;
+}
+
+body.modo-oscuro .cuadricula-info {
+    background-color: var(--color-gris-oscuro);
+}
+
+body.modo-oscuro .elemento-info label {
+    color: #A78BFA;
+}
+
+body.modo-oscuro .elemento-info p {
+    color: var(--color-blanco);
+}
+
+body.modo-oscuro footer {
+    background-color: var(--color-gris-oscuro);
+}
+
+body.modo-oscuro .derechos-autor,
+body.modo-oscuro .enlace-github {
+    color: var(--color-blanco);
+}
+
+body.modo-oscuro .enlace-github:hover {
+    color: #A78BFA;
+}
+
+@media screen and (max-width: 768px) {
+    .encabezado-superior {
+        padding: 1.5rem 1rem;
+    }
+
+    .encabezado-titulos h1 {
+        font-size: 1.8rem;
+    }
+
+    .encabezado-titulos h2 {
+        font-size: 1.2rem;
+    }
+
+    .boton-tema {
+        width: 45px;
+        height: 45px;
+    }
+
+    .encabezado-perfil {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.5rem 1rem;
+    }
+
+    .foto-perfil img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .info-perfil h3 {
+        font-size: 1.5rem;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    .menu a {
+        font-size: 1rem;
+    }
+
+    .cuadricula-info {
+        gap: 1.5rem;
+        padding: 2rem 1.5rem;
+        margin: 2rem 1rem;
+    }
+
+    .elemento-info {
+        flex: 1 1 100%;
+    }
+
+    .elemento-info p {
+        font-size: 1.1rem;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+        padding: 1.5rem 1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .encabezado-titulos h1 {
+        font-size: 1.5rem;
+    }
+
+    .encabezado-titulos h2 {
+        font-size: 1rem;
+    }
+
+    .boton-tema {
+        width: 40px;
+        height: 40px;
+    }
+
+    .foto-perfil img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .info-perfil h3 {
+        font-size: 1.3rem;
+    }
+
+    .menu {
+        gap: 1.5rem;
+    }
+
+    .menu a {
+        font-size: 0.9rem;
+    }
+
+    .cuadricula-info {
+        padding: 1.5rem 1rem;
+    }
+
+    .elemento-info label {
+        font-size: 0.85rem;
+    }
+
+    .elemento-info p {
+        font-size: 1rem;
+    }
+}

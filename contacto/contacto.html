@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Leonardo Gonzalo Martinez</title>
+    <link rel="stylesheet" href="../estilos.css">
+    <link rel="stylesheet" href="contacto.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="contacto.js"></script>
+</head>
+<body>
+    <header>
+        <div class="encabezado-superior">
+            <div class="encabezado-titulos">
+                <h1>Ficha Personal</h1>
+                <h2>Perfil de estudiante</h2>
+            </div>
+            <button id="cambiar-tema" class="boton-tema">
+                <img src="../img/cambio-tema.png" alt="Cambiar tema">
+            </button>
+        </div>
+
+        <div class="encabezado-perfil">
+            <div class="foto-perfil">
+                <img src="../img/alumno.jpeg" alt="Foto de Leonardo Gonzalo Martinez">
+            </div>
+            <div class="info-perfil">
+                <h3>Leonardo Gonzalo Martinez</h3>
+                <nav>
+                    <ul class="menu">
+                        <li><a href="../index.html">HOME</a></li>
+                        <li><a href="https://leonardogmartinez.github.io/comercio/index.html" target="_blank">Local Com</a></li>
+                        <li><a href="https://leonardogmartinez.github.io/fanpage/" target="_blank">Fan Page</a></li>
+                        <li><a href="contacto.html" class="activo">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="contenedor-formulario">
+            <h2 class="titulo-contacto">Contacto</h2>
+            <form id="formulario-contacto">
+                <div class="campos-fila">
+                    <div class="campo-formulario">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre">
+                        <span class="mensaje-error" id="error-nombre"></span>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email">
+                        <span class="mensaje-error" id="error-email"></span>
+                    </div>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="comentarios">Comentarios</label>
+                    <textarea id="comentarios" name="comentarios" rows="6"></textarea>
+                    <span class="mensaje-error" id="error-comentarios"></span>
+                </div>
+
+                <div class="contenedor-boton">
+                    <button type="submit" class="boton-enviar">Enviar</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p class="derechos-autor">© 2025 Todos los derechos reservados</p>
+        <a href="https://github.com/LeonardoGMartinez/parcial_ficha_alumno" target="_blank" class="enlace-github">
+            <img src="../img/github-logo.png" alt="GitHub">
+            Ver en GitHub
+        </a>
+    </footer>
+</body>
+</html>
